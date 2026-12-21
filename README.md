@@ -102,7 +102,7 @@ Because both oscillators follow the same `V_ctrl`, the two saws keep a constant 
 </p>
 
 <p align="center">
-  <img src="images/synth.jpeg" alt="Hardware implementation of the 3-voice VCO" width="60%"><br>
+  <img src="images/synth.jpeg" width="800" alt="Hardware implementation of the 3-voice VCO" width="60%"><br>
   <em>Figure 3: Hardware implementation of the 3-voice VCO, with temperature immunity and potentiometers to tune each of the 6 oscillators.</em>
 </p>
 
