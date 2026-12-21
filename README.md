@@ -51,7 +51,7 @@ where `ΔV` is the hysteresis window of the Schmitt trigger.
 <table>
   <tr>
     <td align="center"><img src="images/osc-lt" alt="LTspice schematic of the oscillator cell"><br><em>(a) LTspice schematic</em></td>
-    <td align="center"><img src="images/osc.jpeg" width="250" alt="Oscillator cell built on hardware"><br><em>(b) Hardware implementation</em></td>
+    <td align="center"><img src="images/osc.jpeg" width="450" alt="Oscillator cell built on hardware"><br><em>(b) Hardware implementation</em></td>
   </tr>
 </table>
 
