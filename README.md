@@ -50,7 +50,7 @@ where `ΔV` is the hysteresis window of the Schmitt trigger.
 
 <table>
   <tr>
-    <td align="center"><img src="images/osc-lt.png" alt="LTspice schematic of the oscillator cell"><br><em>(a) LTspice schematic</em></td>
+    <td align="center"><img src="images/osc-lt" alt="LTspice schematic of the oscillator cell"><br><em>(a) LTspice schematic</em></td>
     <td align="center"><img src="images/osc.jpeg" alt="Oscillator cell built on hardware"><br><em>(b) Hardware implementation</em></td>
   </tr>
 </table>
@@ -97,7 +97,7 @@ Because both oscillators follow the same `V_ctrl`, the two saws keep a constant 
 ### Polyphony and control
 
 <p align="center">
-  <img src="images/synth-lt.png" alt="Complete LTspice schematic of the synthesizer"><br>
+  <img src="images/synth-lt" alt="Complete LTspice schematic of the synthesizer"><br>
   <em>Figure 2: Complete LTspice schematic: three voice channels, each with two oscillator cells, summing stages and RC coupling, combined by the master summer.</em>
 </p>
 
